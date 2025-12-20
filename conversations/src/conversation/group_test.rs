@@ -16,10 +16,12 @@ impl Convo for GroupTestConvo {
     }
 
     fn send_frame(&mut self, _message: &[u8]) -> Result<(), ChatError> {
-        todo!("Not Implemented")
+        // todo!("Not Implemented")
+        Ok(())
     }
 
     fn handle_frame(&mut self, _message: &[u8]) -> Result<(), ChatError> {
-        todo!("Not Implemented")
+        // todo!("Not Implemented")
+        Ok(())
     }
 }

@@ -29,7 +29,7 @@ impl Ctx {
     pub fn send_content(&mut self, _convo_id: ConversationId, _content: &[u8]) -> Vec<PayloadData> {
         // !TODO Replace Mock
         vec![PayloadData {
-            delivery_address: "delivery_address".into(),
+            delivery_address: _convo_id.into(),
             data: vec![40, 30, 20, 10],
         }]
     }

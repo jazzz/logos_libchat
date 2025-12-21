@@ -70,13 +70,12 @@ mod tests {
         assert_eq!(result, 1, "Function should return 1 on success");
 
         // Check that the conversation ID was written to the first label buffer
-        let written_label = std::ffi::CStr::from_bytes_until_nul(&addr_buffer1)
+        let written_addr = std::ffi::CStr::from_bytes_until_nul(&addr_buffer1)
             .unwrap()
             .to_str()
             .unwrap();
 
-        assert_eq!(written_label, "test_conversation_123");
-        println!("Written label: {}", written_label);
+        assert_eq!(written_addr, "test_conversation_123");
 
         unsafe {
             destroy_context(ctx);
